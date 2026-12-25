@@ -1,1 +1,13 @@
-# ai-qa-project
+# Contact List App: AI-driven QA project
+
+- App: https://thinking-tester-contact-list.herokuapp.com
+- AI tool and model: Claude (chat)
+- Video: (link to be added)
+
+## Setup
+1. Install Node.js 20.
+2. `npm install` and `npx playwright install`
+3. Copy `.env.example` to `.env` and fill in a test account.
+
+## Run
+`npm test`, then `npm run report`

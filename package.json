@@ -1,0 +1,10 @@
+{
+  "name": "contact-list-qa",
+  "private": true,
+  "scripts": { "test": "playwright test", "report": "playwright show-report" },
+  "devDependencies": {
+    "@axe-core/playwright": "4.10.1",
+    "@playwright/test": "1.49.1",
+    "dotenv": "16.4.7"
+  }
+}
