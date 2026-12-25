@@ -53,3 +53,9 @@ Feature: auth
     Given a user with a contact who logged out
     When they open /contactList
     Then no contact data is shown
+
+  @FR-AUTH-11
+  Scenario: Redirect after logout
+    Given a user who logged out
+    When they open /contactList
+    Then the login page is shown

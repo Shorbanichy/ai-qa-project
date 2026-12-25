@@ -47,3 +47,9 @@ Feature: add
     Given a user on the Add Contact form
     When they submit email 'abc'
     Then an error is shown and nothing is saved
+
+  @FR-ADD-10
+  Scenario: Future birthdate
+    Given a user on the Add Contact form
+    When they submit birthdate 2090-01-01
+    Then an error is shown and nothing is saved

@@ -13,16 +13,18 @@ Status is for the automated test in GitHub Actions run #4. Test cases marked Not
 | FR-AUTH-07 | P1 | 09-acceptance/auth.feature | TC-007, TC-057 | tests/ui/auth.spec.js | Pass | - |
 | FR-AUTH-08 | P1 | 09-acceptance/auth.feature | TC-008, TC-053, TC-054, TC-055, TC-056 | tests/ui/auth.spec.js | Pass | - |
 | FR-AUTH-09 | P1 | 09-acceptance/auth.feature | TC-009, TC-058 | tests/ui/auth.spec.js | Pass | - |
-| FR-AUTH-10 | P1 | 09-acceptance/auth.feature | TC-010, TC-059 | tests/ui/auth.spec.js | Pass | DEF-03 |
+| FR-AUTH-10 | P1 | 09-acceptance/auth.feature | TC-010, TC-059 | tests/ui/auth.spec.js | Pass | - |
+| FR-AUTH-11 | P2 | 09-acceptance/auth.feature | TC-063 | manual | Fail | DEF-03 |
 | FR-ADD-01 | P1 | 09-acceptance/add.feature | TC-011 | tests/ui/contacts.spec.js | Pass | - |
 | FR-ADD-02 | P1 | 09-acceptance/add.feature | TC-012 | tests/ui/contacts.spec.js | Pass | - |
 | FR-ADD-03 | P1 | 09-acceptance/add.feature | TC-013 | tests/ui/contacts.spec.js | Pass | DEF-02 |
 | FR-ADD-04 | P1 | 09-acceptance/add.feature | TC-014 | tests/ui/contacts.spec.js | Pass | DEF-02 |
 | FR-ADD-05 | P2 | 09-acceptance/add.feature | TC-015 | tests/ui/contacts.spec.js | Pass | - |
-| FR-ADD-06 | P2 | 09-acceptance/add.feature | TC-016, TC-039, TC-040, TC-041, TC-042, TC-046, TC-047, TC-048, TC-049, TC-050, TC-051, TC-052 | tests/ui/contacts.spec.js | Pass | DEF-05 |
+| FR-ADD-06 | P2 | 09-acceptance/add.feature | TC-016, TC-039, TC-040, TC-041, TC-042, TC-046, TC-047, TC-048, TC-049, TC-050, TC-051, TC-052 | tests/ui/contacts.spec.js | Pass | - |
 | FR-ADD-07 | P2 | 09-acceptance/add.feature | TC-017 | tests/ui/contacts.spec.js | Pass | - |
 | FR-ADD-08 | P2 | 09-acceptance/add.feature | TC-018, TC-043, TC-044, TC-045 | tests/ui/contacts.spec.js | Pass | - |
 | FR-ADD-09 | P3 | - | TC-019 | tests/ui/contacts.spec.js | Pass | - |
+| FR-ADD-10 | P2 | 09-acceptance/add.feature | TC-064 | manual | Fail | DEF-05 |
 | FR-VIEW-01 | P1 | 09-acceptance/view.feature | TC-020 | tests/ui/contacts.spec.js | Pass | - |
 | FR-VIEW-02 | P1 | 09-acceptance/view.feature | TC-021 | tests/api/api.spec.js | Pass | - |
 | FR-VIEW-03 | P1 | 09-acceptance/view.feature | TC-022 | tests/ui/contacts.spec.js | Pass | - |

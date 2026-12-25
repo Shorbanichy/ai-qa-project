@@ -61,3 +61,5 @@ TC-059,FR-AUTH-10,Logged out,Open /contactList,-,No contact data,P1,State transi
 TC-060,FR-EDIT-05,Contact exists,Delete then cancel,-,Contact still exists,P1,State transition,Pass
 TC-061,FR-EDIT-04,Contact exists,Delete then accept,-,Contact deleted,P1,State transition,Pass
 TC-062,API-10,Contact deleted,GET the same id,-,404,P1,State transition,Pass
+TC-063,FR-AUTH-11,User logged out,Open /contactList,-,Login page is shown,P2,State transition,Fail
+TC-064,FR-ADD-10,Add Contact form is open,"Enter names and birthdate, submit",2090-01-01,"Error, nothing saved",P2,Boundary value analysis,Fail
