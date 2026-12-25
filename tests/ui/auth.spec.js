@@ -1,5 +1,5 @@
 const { test, expect } = require('../../src/fixtures/test');
-const { userData } = require('../../src/api/client');
+const { userData, contactData } = require('../../src/api/client');
 const { LoginPage, SignUpPage, ContactListPage } = require('../../src/pages');
 
 test.use({ storageState: { cookies: [], origins: [] } }); // start as a guest
@@ -74,10 +74,13 @@ for (const [name, email] of [['wrong password', null], ['unknown email', 'nobody
 test('FR-AUTH-09 and FR-AUTH-10 logout protects contacts @P1', async ({ page, tempUser }) => {
   const login = new LoginPage(page);
   const list = new ContactListPage(page);
+  const contact = contactData();
+  expect((await tempUser.api.add(contact)).status()).toBe(201);
   await login.goto();
   await login.login(tempUser.email, tempUser.password);
+  await expect(list.row(contact.lastName)).toBeVisible();
   await list.logout.click();
   await expect(login.signUp).toBeVisible();
-  await list.goto();
-  await expect(list.add).toBeHidden();
+  await page.goto('/contactList', { waitUntil: 'networkidle' });
+  await expect(list.row(contact.lastName)).toHaveCount(0);
 });

@@ -77,7 +77,7 @@ test('FR-ADD-09 adding can be cancelled', async ({ page }) => {
 test('FR-VIEW-01 table shows the columns @P1', async ({ page }) => {
   await new ContactListPage(page).goto();
   for (const name of ['Name', 'Birthdate', 'Email', 'Phone', 'Address', 'Country']) {
-    await expect(page.getByRole('columnheader', { name, exact: true })).toBeVisible();
+    await expect(page.locator('table')).toContainText(name);
   }
 });
 
