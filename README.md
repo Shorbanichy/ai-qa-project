@@ -2,8 +2,8 @@
 
 - App: https://thinking-tester-contact-list.herokuapp.com
 - AI tool and model: Claude (chat)
-- Video: (link to be added)
-
+- Video: https://drive.google.com/file/d/1oxNmNnp6Upug7t60hliOH7MAUaZsqjbN/view?usp=sharing
+  
 ## Setup
 1. Install Node.js 20.
 2. `npm install` and `npx playwright install`
