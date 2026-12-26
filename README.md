@@ -1,7 +1,7 @@
 # Contact List App: AI-driven QA project
 
 - App: https://thinking-tester-contact-list.herokuapp.com
-- AI tool and model: Claude (chat)
+- AI tool and model: Claude Sonnet 5.6 (chat)
 - Video: https://drive.google.com/file/d/1oxNmNnp6Upug7t60hliOH7MAUaZsqjbN/view?usp=sharing
   
 ## Setup
