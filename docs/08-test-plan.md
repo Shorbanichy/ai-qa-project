@@ -38,7 +38,7 @@ SRS, test plan, acceptance scenarios, test cases, automated tests, execution rep
 ## AI review of this plan
 | # | Finding | Severity | Decision | Reason |
 |---|---|---|---|---|
-| 1 | Performance NFRs are in the SRS but no test is planned | Medium | | |
-| 2 | Only one role does review and testing | Low | | |
-| 3 | No mobile viewport testing | Low | | |
-| 4 | Exit criteria ignore P2 requirements | Medium | | |
+| 1 | Performance NFRs are in the SRS but no test is planned | Medium | Accepted | Listed as not tested |
+| 2 | Only one role does review and testing | Low | Rejected | This is an individual project |
+| 3 | No mobile viewport testing | Low | Rejected | Not required by the SRS |
+| 4 | Exit criteria ignore P2 requirements | Medium | Accepted | P2 failures are reported as defects |
