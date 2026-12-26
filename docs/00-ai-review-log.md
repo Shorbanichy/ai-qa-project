@@ -48,7 +48,7 @@ Approved by the tester.
 | 9 | Interfaces list error codes that no test checks, such as 404 on update | Medium | Accepted | Kept as verify until tested |
 | 10 | Framework ADR does not compare CI cost | Low | Rejected | The run takes only a few minutes |
 
-Proposed by the AI, pending tester approval.
+Approved by the tester.
 
 ## STRATEGY-R1
 | # | Finding | Severity | Decision | Reason |
@@ -64,4 +64,4 @@ Proposed by the AI, pending tester approval.
 | 9 | Manual test cases have no owner or date | Low | Accepted | Needed to track them |
 | 10 | Require 100% automation of all test cases | Low | Rejected | Some checks are better done manually |
 
-Proposed by the AI, pending tester approval.
+Approved by the tester.
