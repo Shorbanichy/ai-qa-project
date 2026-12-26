@@ -11,3 +11,6 @@
 
 ## Run
 `npm test`, then `npm run report`
+
+## Project documents
+All deliverables are in `docs/`. Defects are in GitHub Issues. Test results are in the Actions tab.

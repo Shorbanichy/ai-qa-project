@@ -1,42 +1,42 @@
 ID,SRS ID,Preconditions,Steps,Test data,Expected result,Priority,Type,Status
-TC-001,FR-AUTH-01,a guest on the login page,they click Sign up,Open sign-up data as described,the Add User page opens,P1,Functional,Pass
-TC-002,FR-AUTH-02,a guest with an unused email,they submit all four fields,Sign up data as described,the Contact List opens,P1,Functional,Pass
-TC-003,FR-AUTH-03,an email that is already registered,a guest signs up with it,Used email data as described,'Email address is already in use' is shown,P1,Functional,Pass
-TC-004,FR-AUTH-04,a guest on the Add User page,they submit with one field empty,Missing sign-up field data as described,an error is shown and no account is created,P1,Functional,Pass
-TC-005,FR-AUTH-05,User is on the related page,Click Cancel or Return,Cancel sign-up data as described,the login page opens,P3,Functional,Pass
-TC-006,FR-AUTH-06,a guest on the login page,they type a password,Masked password data as described,the characters are hidden,P2,Functional,Pass
-TC-007,FR-AUTH-07,a registered user,they submit correct email and password,Valid login data as described,the Contact List opens,P1,Functional,Pass
-TC-008,FR-AUTH-08,a registered user,they submit a wrong password,Wrong credentials data as described,'Incorrect username or password' is shown,P1,Functional,Pass
-TC-009,FR-AUTH-09,a logged-in user,they click Logout,Logout data as described,the login page opens,P1,Functional,Pass
-TC-010,FR-AUTH-10,a user with a contact who logged out,they open /contactList,No data after logout data as described,no contact data is shown,P1,Functional,Pass
-TC-011,FR-ADD-01,a logged-in user,they click Add a New Contact,Open form data as described,the form opens,P1,Functional,Pass
-TC-012,FR-ADD-02,a user on the Add Contact form,they submit valid data,Add contact data as described,the contact is in the list,P1,Functional,Pass
-TC-013,FR-ADD-03,a user on the Add Contact form,they submit without a first name,First name required data as described,an error names firstName,P1,Functional,Pass
-TC-014,FR-ADD-04,a user on the Add Contact form,they submit without a last name,Last name required data as described,an error names lastName,P1,Functional,Pass
-TC-015,FR-ADD-05,a user on the Add Contact form,they submit only first and last name,Names only data as described,the contact is saved,P2,Functional,Pass
-TC-016,FR-ADD-06,a user on the Add Contact form,they submit birthdate 1995-13-01,Invalid birthdate data as described,'Birthdate is invalid' is shown,P2,Functional,Pass
-TC-017,FR-ADD-07,a user on the Add Contact form,they submit birthdate 1995-05-10,Valid birthdate data as described,it is shown unchanged,P2,Functional,Pass
-TC-018,FR-ADD-08,a user on the Add Contact form,they submit email 'abc',Invalid email data as described,an error is shown and nothing is saved,P2,Functional,Pass
-TC-019,FR-ADD-09,User is on the related page,Click Cancel or Return,Cancel add data as described,the list opens,P3,Functional,Pass
-TC-020,FR-VIEW-01,a logged-in user,they open the Contact List,Table columns data as described,the contact columns are shown,P1,Functional,Pass
-TC-021,FR-VIEW-02,user A has a contact,user B lists contacts,Data isolation data as described,A's contact is absent,P1,Functional,Pass
-TC-022,FR-VIEW-03,a user with a contact,they click its row,Details data as described,all saved values are shown,P1,Functional,Pass
-TC-023,FR-VIEW-04,User is on the related page,Click Cancel or Return,Return data as described,the list opens,P3,Functional,Pass
-TC-024,FR-EDIT-01,a user on Contact Details,they change the city and submit,Edit contact data as described,the new city is shown,P1,Functional,Pass
-TC-025,FR-EDIT-02,a user on the edit form,they clear the first name and submit,Edit keeps names data as described,an error is shown,P2,Functional,Pass
-TC-026,FR-EDIT-03,a user on Contact Details,they click Delete Contact,Delete asks first data as described,a confirmation appears,P1,Functional,Pass
-TC-027,FR-EDIT-04,a delete confirmation is open,the user accepts,Confirmed delete data as described,the contact is removed,P1,Functional,Pass
-TC-028,FR-EDIT-05,a delete confirmation is open,the user cancels,Cancelled delete data as described,the contact remains,P2,Functional,Pass
-TC-029,API-01,a registered user,POST /users/login is sent,API login data as described,200 with user and token,P1,Functional,Pass
-TC-030,API-02,a valid token,POST /users/logout is sent,API logout data as described,200 and the token stops working,P1,Functional,Pass
-TC-031,API-03,a valid token,POST /contacts is sent with valid data,API add data as described,201 with _id and owner,P1,Functional,Pass
-TC-032,API-04,a user with a contact,GET /contacts is sent,API list data as described,200 and the contact is listed,P1,Functional,Pass
-TC-033,API-05,a user with a contact,GET /contacts/{id} is sent,API get data as described,200 with that contact,P1,Functional,Pass
-TC-034,API-06,a valid token,DELETE /users/me is sent,API delete user data as described,200 and the token stops working,P2,Functional,Pass
-TC-035,API-07,an unused email,POST /users is sent,API create user data as described,201,P1,Functional,Pass
-TC-036,API-08,a user with a contact,PUT /contacts/{id} is sent,API replace data as described,200 with the new values,P2,Functional,Pass
-TC-037,API-09,a user with a contact,PATCH /contacts/{id} changes one field,API patch data as described,only that field changes,P2,Functional,Pass
-TC-038,API-10,a user with a contact,DELETE /contacts/{id} is sent,API delete data as described,200 and a later GET gives 404,P1,Functional,Pass
+TC-001,FR-AUTH-01,a guest on the login page,they click Sign up,"Email qa.user@example.com, password of a temporary test user",the Add User page opens,P1,Functional,Pass
+TC-002,FR-AUTH-02,a guest with an unused email,they submit all four fields,"Email qa.user@example.com, password of a temporary test user",the Contact List opens,P1,Functional,Pass
+TC-003,FR-AUTH-03,an email that is already registered,a guest signs up with it,"Email qa.user@example.com, password of a temporary test user",'Email address is already in use' is shown,P1,Functional,Pass
+TC-004,FR-AUTH-04,a guest on the Add User page,they submit with one field empty,"Email qa.user@example.com, password of a temporary test user",an error is shown and no account is created,P1,Functional,Pass
+TC-005,FR-AUTH-05,User is on the related page,Click Cancel,"Email qa.user@example.com, password of a temporary test user",the login page opens,P3,Functional,Pass
+TC-006,FR-AUTH-06,a guest on the login page,they type a password,"Email qa.user@example.com, password of a temporary test user",the characters are hidden,P2,Functional,Pass
+TC-007,FR-AUTH-07,a registered user,they submit correct email and password,"Email qa.user@example.com, password of a temporary test user",the Contact List opens,P1,Functional,Pass
+TC-008,FR-AUTH-08,a registered user,they submit a wrong password,"Email qa.user@example.com, password of a temporary test user",'Incorrect username or password' is shown,P1,Functional,Pass
+TC-009,FR-AUTH-09,a logged-in user,they click Logout,"Email qa.user@example.com, password of a temporary test user",the login page opens,P1,Functional,Pass
+TC-010,FR-AUTH-10,a user with a contact who logged out,they open /contactList,"Email qa.user@example.com, password of a temporary test user",no contact data is shown,P1,Functional,Pass
+TC-011,FR-ADD-01,a logged-in user,they click Add a New Contact,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",the form opens,P1,Functional,Pass
+TC-012,FR-ADD-02,a user on the Add Contact form,they submit valid data,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",the contact is in the list,P1,Functional,Pass
+TC-013,FR-ADD-03,a user on the Add Contact form,they submit without a first name,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",an error names firstName,P1,Functional,Pass
+TC-014,FR-ADD-04,a user on the Add Contact form,they submit without a last name,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",an error names lastName,P1,Functional,Pass
+TC-015,FR-ADD-05,a user on the Add Contact form,they submit only first and last name,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",the contact is saved,P2,Functional,Pass
+TC-016,FR-ADD-06,a user on the Add Contact form,they submit birthdate 1995-13-01,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",'Birthdate is invalid' is shown,P2,Functional,Pass
+TC-017,FR-ADD-07,a user on the Add Contact form,they submit birthdate 1995-05-10,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",it is shown unchanged,P2,Functional,Pass
+TC-018,FR-ADD-08,a user on the Add Contact form,they submit email 'abc',"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",an error is shown and nothing is saved,P2,Functional,Pass
+TC-019,FR-ADD-09,User is on the related page,Click Cancel,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",the list opens,P3,Functional,Pass
+TC-020,FR-VIEW-01,a logged-in user,they open the Contact List,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",the contact columns are shown,P1,Functional,Pass
+TC-021,FR-VIEW-02,user A has a contact,user B lists contacts,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",A's contact is absent,P1,Functional,Pass
+TC-022,FR-VIEW-03,a user with a contact,they click its row,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",all saved values are shown,P1,Functional,Pass
+TC-023,FR-VIEW-04,User is on the related page,Click Return to Contact List,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",the list opens,P3,Functional,Pass
+TC-024,FR-EDIT-01,a user on Contact Details,they change the city and submit,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",the new city is shown,P1,Functional,Pass
+TC-025,FR-EDIT-02,a user on the edit form,they clear the first name and submit,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",an error is shown,P2,Functional,Pass
+TC-026,FR-EDIT-03,a user on Contact Details,they click Delete Contact,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",a confirmation appears,P1,Functional,Pass
+TC-027,FR-EDIT-04,a delete confirmation is open,the user accepts,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",the contact is removed,P1,Functional,Pass
+TC-028,FR-EDIT-05,a delete confirmation is open,the user cancels,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",the contact remains,P2,Functional,Pass
+TC-029,API-01,a registered user,POST /users/login is sent,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",200 with user and token,P1,Functional,Pass
+TC-030,API-02,a valid token,POST /users/logout is sent,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",200 and the token stops working,P1,Functional,Pass
+TC-031,API-03,a valid token,POST /contacts is sent with valid data,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",201 with _id and owner,P1,Functional,Pass
+TC-032,API-04,a user with a contact,GET /contacts is sent,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",200 and the contact is listed,P1,Functional,Pass
+TC-033,API-05,a user with a contact,GET /contacts/{id} is sent,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",200 with that contact,P1,Functional,Pass
+TC-034,API-06,a valid token,DELETE /users/me is sent,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",200 and the token stops working,P2,Functional,Pass
+TC-035,API-07,an unused email,POST /users is sent,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",201,P1,Functional,Pass
+TC-036,API-08,a user with a contact,PUT /contacts/{id} is sent,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",200 with the new values,P2,Functional,Pass
+TC-037,API-09,a user with a contact,PATCH /contacts/{id} changes one field,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",only that field changes,P2,Functional,Pass
+TC-038,API-10,a user with a contact,DELETE /contacts/{id} is sent,"First name Auto, last name T1234, birthdate 1995-05-10, phone 8005551234, city Dhaka",200 and a later GET gives 404,P1,Functional,Pass
 TC-039,FR-ADD-06,Add Contact form is open,"Enter names and birthdate, submit",abc,Rejected as invalid,P2,Equivalence partitioning,Pass
 TC-040,FR-ADD-06,Add Contact form is open,"Enter names and birthdate, submit",10-05-1995,Rejected as invalid,P2,Equivalence partitioning,Not run
 TC-041,FR-ADD-06,Add Contact form is open,"Enter names and birthdate, submit",empty,Saved without birthdate,P2,Equivalence partitioning,Pass
@@ -63,3 +63,7 @@ TC-061,FR-EDIT-04,Contact exists,Delete then accept,-,Contact deleted,P1,State t
 TC-062,API-10,Contact deleted,GET the same id,-,404,P1,State transition,Pass
 TC-063,FR-AUTH-11,User logged out,Open /contactList,-,Login page is shown,P2,State transition,Fail
 TC-064,FR-ADD-10,Add Contact form is open,"Enter names and birthdate, submit",2090-01-01,"Error, nothing saved",P2,Boundary value analysis,Fail
+TC-065,FR-ADD-02,Add Contact form is open,"Enter names and phone, submit",phone abc,"Error, not saved [verify]",P2,Negative,Not run
+TC-066,FR-ADD-02,Add Contact form is open,"Enter a long first name, submit",first name of 100 characters,"Error, not saved [verify]",P2,Negative,Not run
+TC-067,FR-ADD-03,Add Contact form is open,"Enter spaces as first name, submit",first name '   ',"Error, not saved",P2,Negative,Not run
+TC-068,FR-EDIT-01,Edit form of a contact is open,"Change email, submit",email abc,"Error, old email kept",P2,Negative,Not run
